@@ -677,14 +677,17 @@
 
     /* Certifications Section */
     .certifications { padding: 60px 20px; border-bottom: 1px solid #334155; }
-  .certifications h2 { font-size: 32px; margin-bottom: 30px; text-align: center; }
-  .cert-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-  .cert-card { background: rgba(30, 41, 59, 0.5); border: 1px solid #334155; border-radius: 8px; padding: 20px; display: flex; gap: 14px; align-items: flex-start; }
-  .cert-icon { font-size: 22px; }
-  .cert-name { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
-  .cert-meta { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
-  .cert-id { font-size: 11px; color: #93c5fd; background: rgba(51, 65, 85, 0.5); border: 1px solid #475569; border-radius: 4px; padding: 3px 8px; display: inline-block; }    
-
+    .certifications h2 { font-size: 32px; margin-bottom: 30px; text-align: center; }
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+    .cert-card { background: rgba(30, 41, 59, 0.5); border: 1px solid #334155; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.2s ease; }
+    .cert-card:hover { border-color: #3b82f6; }
+    .cert-thumb { display: block; aspect-ratio: 4 / 3; background: #fff; }
+    .cert-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .cert-info { padding: 16px 18px; }
+    .cert-name { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+    .cert-meta { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+    .cert-id { font-size: 11px; color: #93c5fd; background: rgba(51, 65, 85, 0.5); border: 1px solid #475569; border-radius: 4px; padding: 3px 8px; display: inline-block; }
+    
     /* Contact Section */
     .contact-wrapper {
       max-width: 600px;
@@ -1347,74 +1350,99 @@
       </div>
     </div>
   </section>
-
-  <!-- Certifications -->
-  <section  class="certifications" id="certifications-section">
-   <h2>Certifications & Learning</h2>
+<!-- Certifications -->
+  <section class="certifications" id="certifications-section">
+    <h2>Certifications &amp; Learning</h2>
     <div class="cert-grid">
+
       <div class="cert-card reveal">
-        <div class="cert-icon">🎓</div>
-        <div>
+        <a class="cert-thumb" href="assets/certificates/cert-zidio-training.jpg" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-zidio-training.jpg" alt="Web Development Training certificate - Zidio Development" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <div class="cert-name">Web Development Training</div>
+          <div class="cert-meta">Zidio Development • Jul 20 – Oct 20, 2026</div>
+          <span class="cert-id">ID: ZID-V-2B1A07D45EAC</span>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <a class="cert-thumb" href="assets/certificates/cert-zidio-internship.jpg" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-zidio-internship.jpg" alt="Web Development Internship certificate - Zidio Development" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <div class="cert-name">Web Development Internship Certificate</div>
+          <div class="cert-meta">Zidio Development • Jul 20 – Oct 20, 2026</div>
+          <span class="cert-id">ID: ZID-V-896FE223ECAF</span>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <a class="cert-thumb" href="assets/certificates/cert-zidio-experience.jpg" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-zidio-experience.jpg" alt="Certificate of Experience - Zidio Development" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <div class="cert-name">Certificate of Experience</div>
+          <div class="cert-meta">Zidio Development • Jul 20 – Oct 20, 2026</div>
+          <span class="cert-id">Ref: ZID-EXP-E8AD3EE</span>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <a class="cert-thumb" href="assets/certificates/cert-esoft-internship.jpg" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-esoft-internship.jpg" alt="Full Stack Development Internship certificate - e-Soft Solutions" loading="lazy">
+        </a>
+        <div class="cert-info">
           <div class="cert-name">Full Stack Development Internship</div>
-          <div class="cert-meta">e-Soft Solutions, Trichy • June 2025</div>
+          <div class="cert-meta">e-Soft Solutions, Trichy • Jun 2025</div>
         </div>
       </div>
+
       <div class="cert-card reveal">
-        <div class="cert-icon">🏆</div>
-        <div>
+        <a class="cert-thumb" href="assets/certificates/cert-novitech-fullstack.jpg" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-novitech-fullstack.jpg" alt="30 Days MasterClass in Full Stack Development certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
           <div class="cert-name">30 Days MasterClass in Full Stack Development</div>
-          <div class="cert-meta">NoviTech R&D Pvt Ltd • Jan–Feb 2026</div>
-          <span class="cert-id">ID: NT_B0759BE35</span>
+          <div class="cert-meta">NoviTech R&amp;D Pvt Ltd • Jan 8 – Feb 17, 2026</div>
+          <span class="cert-id">ID: NT_B57FSDET356</span>
         </div>
       </div>
+
       <div class="cert-card reveal">
-        <div class="cert-icon">🐍</div>
-        <div>
-          <div class="cert-name">Web Development with Python Flask</div>
+        <a class="cert-thumb" href="assets/certificates/cert-novitech-ai.jpg" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-novitech-ai.jpg" alt="30 Days MasterClass in Artificial Intelligence certificate" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <div class="cert-name">30 Days MasterClass in Artificial Intelligence</div>
+          <div class="cert-meta">NoviTech R&amp;D Pvt Ltd • Sep 9 – Oct 17, 2026</div>
+          <span class="cert-id">ID: NT_B49AIET147</span>
+        </div>
+      </div>
+
+      <div class="cert-card reveal">
+        <a class="cert-thumb" href="assets/certificates/cert-guvi-flask.png" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-guvi-flask.png" alt="Web Development with Python Flask certificate - GUVI" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <div class="cert-name">Web Development with Python Flask - Tamil</div>
           <div class="cert-meta">GUVI Geek Networks, HCL Group • Jan 2026</div>
-          <span class="cert-id">ID: 47H8261l9k</span>
+          <span class="cert-id">ID: 47H8261l9k9aC9rJ73</span>
         </div>
       </div>
+
       <div class="cert-card reveal">
-        <div class="cert-icon">🐍</div>
-        <div>
-          <div class="cert-name">Python Programming Course: Beginner to Advanced with Certification</div>
+        <a class="cert-thumb" href="assets/certificates/cert-guvi-python.png" target="_blank" rel="noopener">
+          <img src="assets/certificates/cert-guvi-python.png" alt="Python Programming Course certificate - GUVI" loading="lazy">
+        </a>
+        <div class="cert-info">
+          <div class="cert-name">Python Programming Course in Tamil: Beginner to Advanced with Certification</div>
           <div class="cert-meta">GUVI Geek Networks, HCL Group • Issued Aug 30, 2026</div>
           <span class="cert-id">ID: 07X684w87bxp5118e9</span>
         </div>
       </div>
-      <div class="cert-card reveal">
-        <div class="cert-icon">🤖</div>
-        <div>
-          <div class="cert-name">Artificial Intelligence Course </div>
-          <div class="cert-meta"> NoviTech R&D Pvt Ltd (Sept — Oct)2026</div>
-          <span class="cert-id">ID: NT_B49AIET147</span>
-        </div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="cert-icon">🎓</div>
-        <div>
-          <div class="cert-name">Web Development Training </div>
-          <div class="cert-meta"> Zidio Development · Jul 20 – Oct 20, 2026</div>
-          <span class="cert-id">ID: ZID-V-2B1A07D45EAC</span>
-        </div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="cert-icon">💼</div>
-        <div>
-          <div class="cert-name">Web Development Internship Certificate </div>
-          <div class="cert-meta"> Zidio Development · Jul 20 – Oct 20, 2026</div>
-          <span class="cert-id">ID: ZID-V-896FE223ECAF</span>
-        </div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="cert-icon">⭐</div>
-        <div>
-          <div class="cert-name">Certificate of Experience </div>
-          <div class="cert-meta"> Zidio Development · Jul 20 – Oct 20, 2026</div>
-          <span class="cert-id">Ref: ZID-EXP-E8AD3EE</span>
-        </div>
-      </div>
+
+    </div>
   </section>
 
 <!-- Experience Timeline -->
